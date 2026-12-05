@@ -2,9 +2,9 @@ repository = "https://github.com/NikoHXX/show-comment"
 suggest = ["pom.xml", "package-info.java", "AGENTS.md"]
 
 [[versions]]
-version = "0.2.7"
-package = "https://github.com/NikoHXX/show-comment/releases/download/v0.2.7/nikohxx.show-comment-0.2.7.oiplugin"
-sha256 = "d789b837f9cddf8efb6d439adf92ee0d9ca58fd56165e21036b99e95a95ad416"
+version = "0.2.8"
+package = "https://github.com/NikoHXX/show-comment/releases/download/v0.2.8/nikohxx.show-comment-0.2.8.oiplugin"
+sha256 = "2e7c78edc9cf1960a66d6feb699950cac02e5991c47e27c0b94ee4b23d3d4a50"
 
 [[versions]]
 version = "0.2.6"
