@@ -5,6 +5,7 @@ suggest = ["pom.xml", "package-info.java", "AGENTS.md"]
 version = "0.3.0"
 package = "https://github.com/NikoHXX/show-comment/releases/download/v0.3.0/nikohxx.show-comment-0.3.0.oiplugin"
 sha256 = "510cd0e781c22ccaf56bb191b1dfd8355fc23bbee6c5594ecc2f7808e0ebec6b"
+
 [[versions]]
 version = "0.2.9"
 package = "https://github.com/NikoHXX/show-comment/releases/download/v0.2.9/nikohxx.show-comment-0.2.9.oiplugin"
